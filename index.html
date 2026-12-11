@@ -7,22 +7,12 @@
 <style>
 * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
 body { background:#050b1a; color:white; text-align:center; }
-.hero {
-  min-height:100vh;
-  display:flex; flex-direction:column; justify-content:center; align-items:center;
-  padding:20px;
-  background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600&q=80');
-  background-size:cover; background-position:center;
-}
+.hero { min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; padding:20px; background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600&q=80'); background-size:cover; background-position:center; }
 .logo { font-size:14px; letter-spacing:4px; color:#00d4ff; margin-bottom:10px; font-weight:bold; }
 h1 { font-size:48px; line-height:1.1; margin-bottom:10px; }
 h1 span { color:#00d4ff; }
 p { max-width:600px; font-size:17px; line-height:1.6; color:#d8e2ff; margin:10px auto 25px; }
-.btn {
-  display:block; width:100%; max-width:340px;
-  padding:16px; margin:10px auto; border-radius:12px;
-  font-size:17px; font-weight:bold; text-decoration:none;
-}
+.btn { display:block; width:100%; max-width:340px; padding:16px; margin:10px auto; border-radius:12px; font-size:17px; font-weight:bold; text-decoration:none; }
 .btn-main { background:#00d4ff; color:#001a25; }
 .btn-va { background:white; color:#050b1a; }
 .btn-discord { background:#5865F2; color:white; }
@@ -34,8 +24,32 @@ p { max-width:600px; font-size:17px; line-height:1.6; color:#d8e2ff; margin:10px
 .steps h2 { margin-bottom:20px; font-size:26px; }
 .step { background:rgba(255,255,255,0.08); max-width:400px; margin:12px auto; padding:16px; border-radius:12px; text-align:left; }
 .step b { color:#00d4ff; font-size:18px; }
+.fleet { background:#050b1a; padding:35px 20px; }
+.fleet h2 { margin-bottom:8px; font-size:26px; }
+.fleet p { font-size:15px; color:#d8e2ff; margin-bottom:20px; }
+.fleet-grid { display:flex; flex-wrap:wrap; gap:16px; justify-content:center; max-width:1100px; margin:0 auto; }
+.fleet-card { background:white; color:#050b1a; border-radius:16px; overflow:hidden; width:320px; text-align:left; }
+.fleet-card img { width:100%; height:180px; object-fit:cover; display:block; background:#eef2ff; }
+.fleet-card .info-fleet { padding:16px; }
+.fleet-card .code { font-size:12px; letter-spacing:2px; color:#00a8cc; font-weight:bold; }
+.fleet-card h3 { font-size:20px; margin:4px 0; }
+.fleet-card .desc { font-size:13px; color:#666; margin-bottom:10px; }
+.fleet-card .specs { display:flex; gap:12px; font-size:13px; background:#f1f5ff; padding:10px; border-radius:10px; margin-bottom:12px; }
+.fleet-card .specs b { display:block; font-size:15px; }
+.btn-details { display:block; text-align:center; background:#050b1a; color:white; padding:12px; border-radius:10px; text-decoration:none; font-weight:bold; font-size:14px; }
+.hubs { background:#0a1530; padding:35px 20px; }
+.hubs h2 { margin-bottom:8px; font-size:26px; }
+.hubs p { font-size:15px; color:#d8e2ff; margin-bottom:20px; }
+.hubs-grid { display:flex; flex-wrap:wrap; gap:16px; justify-content:center; max-width:1100px; margin:0 auto; }
+.hub-card { background:white; color:#050b1a; border-radius:16px; overflow:hidden; width:320px; text-align:left; }
+.hub-card img { width:100%; height:180px; object-fit:cover; display:block; background:#eef2ff; }
+.hub-card .info-hub { padding:16px; }
+.hub-card .code { font-size:12px; letter-spacing:2px; color:#00a8cc; font-weight:bold; }
+.hub-card h3 { font-size:20px; margin:4px 0; }
+.hub-card .desc { font-size:13px; color:#666; margin-bottom:10px; }
+.hub-card .specs { font-size:13px; background:#f1f5ff; padding:10px; border-radius:10px; margin-bottom:12px; line-height:1.6; }
 .footer { padding:20px; font-size:12px; color:#888; }
-@media(max-width:600px){ h1{font-size:34px;} }
+@media(max-width:600px){ h1{font-size:34px;} .fleet-card,.hub-card{width:100%; max-width:400px;} }
 </style>
 </head>
 <body>
@@ -44,12 +58,10 @@ p { max-width:600px; font-size:17px; line-height:1.6; color:#d8e2ff; margin:10px
   <div class="logo">✈️ VIRTUAL AIRLINE</div>
   <h1>GLOBAL AIRLINES<br><span>INTERNATIONAL</span></h1>
   <p>Tu aerolínea virtual. Vuela nuestras rutas, registra tus horas reales y forma parte de la tripulación. Todo el sistema de vuelos se maneja en Vaeroly.</p>
-
   <a class="btn btn-main" href="https://vaeroly.com/va/global-airlines-international" target="_blank">✈️ VOLAR AHORA EN VAEROLY →</a>
   <a class="btn btn-va" href="https://vaeroly.com/va/global-airlines-international#apply" target="_blank">👨‍✈️ UNIRME A LA AEROLÍNEA</a>
   <a class="btn btn-va" href="https://vaeroly.com/va/global-airlines-international/route-list" target="_blank">🗺️ VER RUTAS Y FLOTA</a>
   <a class="btn btn-discord" href="https://discord.gg/X3F93pdfM7" target="_blank">💬 UNIRME AL DISCORD</a>
-
   <div class="info">
     <div class="card"><b>VAEROLY</b><span>Sistema Oficial</span></div>
     <div class="card"><b>PIREPS</b><span>Vuelos Reales</span></div>
@@ -62,6 +74,41 @@ p { max-width:600px; font-size:17px; line-height:1.6; color:#d8e2ff; margin:10px
   <div class="step"><b>1. Aplica en Vaeroly</b><br>Entra y dale a Apply para unirte a Global Airlines International.</div>
   <div class="step"><b>2. Únete a Discord</b><br>Ahí está la comunidad, avisos y ayuda para volar.</div>
   <div class="step"><b>3. Vuela y reporta</b><br>Elige tu ruta en Vaeroly, vuela y registra tu PIREP.</div>
+</div>
+
+<div class="fleet">
+  <h2>✈️ Nuestra Flota - 18 Aviones</h2>
+  <p>Livery oficial: fuselaje blanco, franja teal + navy, cola negra con globo teal.</p>
+  <div class="fleet-grid">
+    <div class="fleet-card"><img src="images/A319.jpg" alt="A319"><div class="info-fleet"><div class="code">A319</div><h3>Airbus A319</h3><div class="desc">Rutas Cortas • Regional</div><div class="specs"><div><b>128</b>Pasajeros</div><div><b>3,750 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/A320neo.jpg" alt="A320neo"><div class="info-fleet"><div class="code">A320neo</div><h3>Airbus A320neo</h3><div class="desc">FLOTA PRINCIPAL • El Caballo de Batalla</div><div class="specs"><div><b>180</b>Pasajeros</div><div><b>3,400 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/A321neo.jpg" alt="A321neo"><div class="info-fleet"><div class="code">A321neo</div><h3>Airbus A321neo</h3><div class="desc">Rutas Largas • Largo Alcance</div><div class="specs"><div><b>220</b>Pasajeros</div><div><b>4,000 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/B738.jpg" alt="B738"><div class="info-fleet"><div class="code">B738</div><h3>Boeing 737-800</h3><div class="desc">Rutas Medias • Pasajeros</div><div class="specs"><div><b>189</b>Pasajeros</div><div><b>2,935 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/B739.jpg" alt="B739"><div class="info-fleet"><div class="code">B739</div><h3>Boeing 737-900</h3><div class="desc">Rutas Medias • Pasajeros</div><div class="specs"><div><b>215</b>Pasajeros</div><div><b>2,950 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/B38M.jpg" alt="B38M"><div class="info-fleet"><div class="code">B38M</div><h3>Boeing 737 MAX 8</h3><div class="desc">Rutas Medias • Pasajeros</div><div class="specs"><div><b>178</b>Pasajeros</div><div><b>3,550 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/B788.jpg" alt="B788"><div class="info-fleet"><div class="code">B788</div><h3>Boeing 787-8</h3><div class="desc">Largo Alcance • Dreamliner</div><div class="specs"><div><b>242</b>Pasajeros</div><div><b>7,300 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/B77W.jpg" alt="B77W"><div class="info-fleet"><div class="code">B77W</div><h3>Boeing 777-300ER</h3><div class="desc">Largo Alcance • Bandera</div><div class="specs"><div><b>368</b>Pasajeros</div><div><b>7,370 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/A339.jpg" alt="A339"><div class="info-fleet"><div class="code">A339</div><h3>Airbus A330-900neo</h3><div class="desc">Largo Alcance • Pasajeros</div><div class="specs"><div><b>287</b>Pasajeros</div><div><b>7,200 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/E175.jpg" alt="E175"><div class="info-fleet"><div class="code">E175</div><h3>Embraer 175</h3><div class="desc">Regional Jet • Corto</div><div class="specs"><div><b>88</b>Pasajeros</div><div><b>2,200 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/E190.jpg" alt="E190"><div class="info-fleet"><div class="code">E190</div><h3>Embraer 190</h3><div class="desc">Regional Jet • Medio</div><div class="specs"><div><b>114</b>Pasajeros</div><div><b>2,400 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/AT72.jpg" alt="AT72"><div class="info-fleet"><div class="code">AT72</div><h3>ATR 72-600</h3><div class="desc">Regional • Turbohélice</div><div class="specs"><div><b>78</b>Pasajeros</div><div><b>800 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/D228.jpg" alt="D228"><div class="info-fleet"><div class="code">D228</div><h3>Dornier 228</h3><div class="desc">Regional • Turbohélice</div><div class="specs"><div><b>19</b>Pasajeros</div><div><b>600 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/DC9.jpg" alt="DC9"><div class="info-fleet"><div class="code">DC9</div><h3>McDonnell Douglas DC-9</h3><div class="desc">Clásico • Regional</div><div class="specs"><div><b>115</b>Pasajeros</div><div><b>1,400 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/C172.jpg" alt="C172"><div class="info-fleet"><div class="code">C172</div><h3>Cessna 172 Skyhawk</h3><div class="desc">Entrenamiento • Escuela</div><div class="specs"><div><b>4</b>Pasajeros</div><div><b>640 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/C208.jpg" alt="C208"><div class="info-fleet"><div class="code">C208</div><h3>Cessna 208 Caravan</h3><div class="desc">Utilitario • Carga / Pasajeros</div><div class="specs"><div><b>14</b>Pasajeros</div><div><b>1,000 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/PC12.jpg" alt="PC12"><div class="info-fleet"><div class="code">PC12</div><h3>Pilatus PC-12</h3><div class="desc">Ejecutivo • Turbohélice</div><div class="specs"><div><b>9</b>Pasajeros</div><div><b>1,800 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+    <div class="fleet-card"><img src="images/TMB.jpg" alt="TMB"><div class="info-fleet"><div class="code">TMB</div><h3>Socata TBM 930</h3><div class="desc">Ejecutivo • Turbohélice</div><div class="specs"><div><b>6</b>Pasajeros</div><div><b>1,700 mn</b>Alcance</div></div><a class="btn-details" href="#">Ver detalles →</a></div></div>
+  </div>
+</div>
+
+<div class="hubs">
+  <h2>🗺️ Nuestros Hubs - 3 Bases</h2>
+  <p>Desde aquí despegan todas nuestras rutas. Elige tu base y empieza a volar.</p>
+  <div class="hubs-grid">
+    <div class="hub-card"><img src="images/hub-muha.jpg" alt="MUHA"><div class="info-hub"><div class="code">MUHA</div><h3>La Habana - Cuba</h3><div class="desc">Aeropuerto Internacional José Martí • Hub Caribe</div><div class="specs">📍 La Habana, Cuba<br>✈️ Rutas Caribe y Regional<br>🛫 Base Principal</div><a class="btn-details" href="https://vaeroly.com/va/global-airlines-international/route-list" target="_blank">Ver rutas desde MUHA →</a></div></div>
+    <div class="hub-card"><img src="images/hub-mmgl.jpg" alt="MMGL"><div class="info-hub"><div class="code">MMGL</div><h3>Guadalajara - México</h3><div class="desc">Aeropuerto Internacional Miguel Hidalgo • Hub Principal México</div><div class="specs">📍 Guadalajara, Jalisco, México<br>✈️ Rutas Nacionales e Internacionales<br>🛫 Base Principal</div><a class="btn-details" href="https://vaeroly.com/va/global-airlines-international/route-list" target="_blank">Ver rutas desde MMGL →</a></div></div>
+    <div class="hub-card"><img src="images/hub-kmia.jpg" alt="KMIA"><div class="info-hub"><div class="code">KMIA</div><h3>Miami - USA</h3><div class="desc">Aeropuerto Internacional de Miami • Hub Internacional</div><div class="specs">📍 Miami, Florida, USA<br>✈️ Rutas USA y Largo Alcance<br>🛫 Base Internacional</div><a class="btn-details" href="https://vaeroly.com/va/global-airlines-international/route-list" target="_blank">Ver rutas desde KMIA →</a></div></div>
+  </div>
 </div>
 
 <div class="footer">
